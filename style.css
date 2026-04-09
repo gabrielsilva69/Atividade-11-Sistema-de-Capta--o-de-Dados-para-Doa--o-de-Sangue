@@ -1,0 +1,51 @@
+body {
+    background-color: rgb(0, 0, 0);
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.caixa {
+    background: #2b2b2b;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    color: white;
+}
+
+input,
+select {
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: rgb(255, 0, 0);
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#erro {
+    color: red;
+    font-size: 14px;
+}
+
+#lista {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+footer {
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+}
